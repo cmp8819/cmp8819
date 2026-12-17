@@ -1,18 +1,22 @@
 # Hi, I'm Christopher Patton 👋
 
-### Computer Science Graduate | Software Engineering | AI & Automation
+### Computer Science Graduate | Software Development | Backend Engineering | AI & Automation
 
 📍 Marietta, GA
 
 ## About Me
 
-I'm a computer science graduate from Oregon State University
-with interests in software development, artificial intelligence,
-automation, parallel computing, and solving practical problems
-through technology.
+I am a computer science graduate from Oregon State University
+with experience in software development, backend development,
+software testing, artificial intelligence evaluation, and
+process automation.
 
-I am currently pursuing opportunities in software engineering,
-information technology, and AI-related development.
+My technical interests include application development,
+data structures and algorithms, distributed systems,
+software quality assurance, and AI-assisted development.
+
+I am actively pursuing opportunities in software engineering,
+information technology, software testing, and artificial intelligence.
 
 ## 🎓 Education
 
@@ -28,49 +32,101 @@ information technology, and AI-related development.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-### Technologies and Tools
+### Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-- OpenMP and MPI
-- NVIDIA CUDA
-- SIMD / SSE
+### Technologies and Software Engineering Concepts
+
+- Object-oriented programming
+- Backend development
+- Data structures and algorithms
+- Software testing and quality assurance
+- Client-server communication
+- ZeroMQ and request-reply messaging
+- JSON and CSV data processing
 - Tkinter and PyInstaller
-- Visual Studio
-- Software testing and debugging
+- OpenMP, MPI and NVIDIA CUDA
+- Multithreading and synchronization
+- SIMD / SSE performance optimization
+- Continuous integration
+- Debugging and code review
 
-## 🚀 Featured Project
+## 📱 Collaborative Software Engineering
 
-### [Random File Picker v3](https://github.com/cmp8819/random-file-picker)
+### [Flexcellence — iOS Fitness Application](https://apps.apple.com/us/app/flexcellence/id6452840845)
 
-A Python-based Windows desktop application designed to automate
-randomized file selection, filtering, and batch file management.
+Collaborative software engineering project undertaken
+during my computer science studies at Oregon State University.
 
-**Key features:**
+My primary contributions included:
 
-- Graphical user interface
+- Backend software development
+- Software testing and quality assurance
+- Collaborative application development
+
+The application was published on the Apple App Store.
+
+## 🚀 Featured Applications
+
+### Random File Picker v3
+
+[View Repository](https://github.com/cmp8819/random-file-picker)
+
+A Python-based Windows desktop application designed to
+automate randomized file selection and batch file management.
+
+Features include:
+
+- Graphical desktop interface
 - Recursive directory scanning
 - Randomized file selection
-- Custom file extension filtering
-- Automated file copying and moving
-- Windows clipboard integration
-- Automated testing and continuous integration
+- File extension filtering
+- Batch copying and moving
+- Windows Explorer clipboard integration
+- Automated unit testing
 
-Developed iteratively with AI assistance to solve a practical
-file management problem.
+### Fitcize — Exercise Management Application
 
-## 🔬 Academic Projects
+An independently developed Python application originally
+created during my computer science studies to demonstrate
+my application development capabilities.
 
-My computer science coursework includes projects involving
-high-performance computing, parallel programming, numerical
-simulation, and software optimization.
+The restored version includes:
+
+- Tkinter graphical interface
+- Exercise planning and management
+- Countdown timer
+- Configurable randomization
+- JSON workout persistence
+- Input validation and automated testing
+
+Fitcize also served as a demonstration of my software
+development capabilities before my involvement in Flexcellence.
+
+## 🐍 Python Project Portfolio
+
+| Project | Technical Focus |
+|---|---|
+| Library Management System | OOP, inheritance, inventory and state management |
+| Real Estate Game | Game logic, object-oriented design, transactions |
+| Lemonade Stand | Business logic, sales tracking, exception handling |
+| Python Algorithms | Sorting, searching, linked lists, recursion |
+| Python Data Processing | JSON, CSV, statistics, file operations |
+| Python Networking Labs | ZeroMQ, client-server communication |
+| Python Software Testing | Unit testing, regression testing, boundary analysis |
+
+## ⚡ High-Performance Computing Portfolio
 
 | Project | Technologies |
 |---|---|
@@ -79,41 +135,57 @@ simulation, and software optimization.
 | Parallel Ecosystem Simulation | OpenMP, C++ |
 | SIMD Performance Benchmark | SSE, C++ |
 | Parallel Monte Carlo Simulation | OpenMP, C++ |
-| Thread-Safe Stack Concurrency | OpenMP, C++ |
+| Stack Concurrency Experiment | OpenMP, C++ |
 | SIMD Benchmark Sweep | C++, Bash |
 | Parallel Array Benchmark | OpenMP, C++ |
 
-Academic source repositories are currently private pending
-publication review.
+Academic projects are currently undergoing restoration,
+testing, documentation, and publication review.
+Some source repositories remain private.
+
+Portfolio restoration and personal application development
+include documented AI-assisted improvements.
 
 ## 🤖 Artificial Intelligence Experience
 
-Experience with AI training, model response evaluation,
-technical problem-solving, and AI-assisted software development
-through independent projects and contract work.
+Independent AI evaluation and training work through
+Mercor, Outlier, Alignerr, and Prolific.
+
+My experience across these engagements includes:
+
+- Evaluating AI-generated Python, JavaScript, and SQL code
+- Debugging and correcting programming errors
+- Reviewing and refactoring generated code
+- Designing complex prompts
+- Identifying AI hallucinations and factual inaccuracies
+- Evaluating mathematical and logical reasoning
+- Applying scoring rubrics and quality standards
+- Performing multimedia evaluation and factual verification
 
 ## 🌱 Currently Developing
 
-- Practical Python applications
+- Practical software applications
+- Backend development capabilities
 - AI-powered automation tools
-- Software testing and continuous integration skills
+- Automated testing and continuous integration
+- Data processing and database skills
 - Modern software engineering practices
-- A growing portfolio of technical projects
 
 ## 🎯 Career Interests
 
 - Software Engineering
+- Backend Development
+- Application Development
+- Software Quality Assurance
 - Information Technology
 - Artificial Intelligence
-- Software Quality Assurance
-- Application Development
 - Process Automation
-- Parallel and Distributed Computing
+- Distributed Computing
 
 ## 📫 Connect With Me
 
 - **Location:** Marietta, GA
 - **GitHub:** [cmp8819](https://github.com/cmp8819)
 
-**Open to entry-level software engineering, IT,
-and AI-related opportunities.**
+**Open to junior software engineering, backend development,
+software testing, IT, and AI-related opportunities.**
